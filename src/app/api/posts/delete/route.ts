@@ -11,3 +11,4 @@ export async function DELETE(req: Request) {
   await supabase.from("posts").delete().eq("id", id);
   return NextResponse.json({ message: "Deleted" });
 }
+
